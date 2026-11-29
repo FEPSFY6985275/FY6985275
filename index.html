@@ -57,48 +57,6 @@
         <td><a href="#references">References</a></td>
     </tr>
 </table>
-
- <!-- //////////////////////////////////////////////////////////////////////////////// -->
-  <!-- ////////////////////////////// Word count function ////////////////////////////// -->
-  <!-- //////////////////////////////////////////////////////////////////////////////// -->
-<!-- Placeholder for total word count -->
-<p id="totalWordCount"></p>
-<hr>
-<script>
-  // Function to calculate and display word count for a specified section
-  function displayWordCount(sectionId, outputId) {
-    // Get the text content from the specified section
-    const text = document.getElementById(sectionId).textContent;
-    // Split text into words based on spaces and filter out any empty strings
-    const wordArray = text.trim().split(/\s+/);
-    // Count the words
-    const wordCount = wordArray.length;
-    // Return the word count for summing purposes
-    return wordCount;
-  }
-  // Function to calculate and display total word count from selected sections
-  function displayTotalWordCount() {
-    // Calculate word count for each section and accumulate the total
-    const AbstractCount = displayWordCount("AbstractCount");
-    const IntroductionCount = displayWordCount("Introduction: The Growing Need for IoT Security");
-    const Section2Count = displayWordCount("Common Vulnerabilities in IoT systems");
-    const Section3Count = displayWordCount("How AI identifies Cyber Threats");
-    const Section4Count = displayWordCount("The Potential of AI-Driven Protection");
-    const Section5Count = displayWordCount("Limitations of AI in IoT Security");
-    const ConclusionCount = displayWordCount("Conclusion: The Future of IoT Security");
-    const ReferenceCount = displayWordCount("References");
-    // Calculate the sum of all selected sections
-    const totalWordCount = AbstractCount + IntroductionCount + Section2Count + Section3Count + Section4Count + Section5Count + ConclusionCount + ReferenceCount;
-    // Display the total word count
-    document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
-  }
-  // Run the function for specific sections and display total count when the page loads
-  window.onload = displayTotalWordCount;
-</html>
-
-</head>
-
-  
   
 <!-- Sections -->
 <h3 id="abstract"><b>Abstract</b></h3>
@@ -308,3 +266,43 @@
     // Initial load to display the time on page load
     window.onload = getLastUpdatedTime;
 </script>
+
+ <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- ////////////////////////////// Word count function ////////////////////////////// -->
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+<!-- Placeholder for total word count -->
+<p id="totalWordCount"></p>
+<hr>
+<script>
+  // Function to calculate and display word count for a specified section
+  function displayWordCount(sectionId, outputId) {
+    // Get the text content from the specified section
+    const text = document.getElementById(sectionId).textContent;
+    // Split text into words based on spaces and filter out any empty strings
+    const wordArray = text.trim().split(/\s+/);
+    // Count the words
+    const wordCount = wordArray.length;
+    // Return the word count for summing purposes
+    return wordCount;
+  }
+  // Function to calculate and display total word count from selected sections
+  function displayTotalWordCount() {
+    // Calculate word count for each section and accumulate the total
+    const AbstractCount = displayWordCount("AbstractCount");
+    const IntroductionCount = displayWordCount("Introduction: The Growing Need for IoT Security");
+    const Section2Count = displayWordCount("Common Vulnerabilities in IoT systems");
+    const Section3Count = displayWordCount("How AI identifies Cyber Threats");
+    const Section4Count = displayWordCount("The Potential of AI-Driven Protection");
+    const Section5Count = displayWordCount("Limitations of AI in IoT Security");
+    const ConclusionCount = displayWordCount("Conclusion: The Future of IoT Security");
+    const ReferenceCount = displayWordCount("References");
+    // Calculate the sum of all selected sections
+    const totalWordCount = AbstractCount + IntroductionCount + Section2Count + Section3Count + Section4Count + Section5Count + ConclusionCount + ReferenceCount;
+    // Display the total word count
+    document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
+  }
+  // Run the function for specific sections and display total count when the page loads
+  window.onload = displayTotalWordCount;
+</html>
+</script
+</head>
