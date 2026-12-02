@@ -58,13 +58,13 @@
 <!-- Sections -->
 <h3 id="abstract"><b>Abstract</b></h3>
   
-  <p id = "AbstractText">
+  <p id = "Abstract_InText">
     The widespread adoption of Internet of Things (IoT) devices creates significant cybersecurity challenges, as connected devices are vulnerable to unauthorised access, data breaches and cyberattacks.
     Artificial Intelligence (AI) offers a potential solution by analysing device activity and identifying suspicious behaviour. This article explores how AI detects cyber threats, examines common IoT 
     vulnerabilities and evaluates the advantages and limitations of AI-based security. It also considers whether lightweight AI can protect devices with limited processing power and energy resources.
   </p>
 
-  <p id="AbstractWordCount"></p>
+  
   
 <h3 id="introduction"><b>Introduction:The Growing Need for IoT Security</b></h3>
   <p id = "Introduction_InText">
@@ -75,7 +75,6 @@
     protection, accuracy, and system performance?
   </p>
 
-  <p id="IntroductionWordCount"></p>
   
 <h3 id="vulnerabilities"><b>Common Vulnerabilities in IoT systems</b></h3>
   <p id = "Vulnerabilities_InText">
@@ -86,7 +85,6 @@
     solutions that identify threats and protect connected devices and networks. (Intizar et al. 2026; Kareem et al. 2025).
   </p>
   
-  <p id="VulnerabilitiesWordCount"></p>
 
 <h3 id="threats"><b>How AI identifies Cyber Threats</b></h3>
   <p id = "Threats_InText">
@@ -96,7 +94,6 @@
     metric that considers how accurately a model identifies threats. Although these results are promising, benchmark datasets may not reflect how accurately a model performs in real-world IoT environments. 
     Different devices and network conditions could affect how well a model performs (DeMedeiros et al. 2023). 
   </p>
-  <p id = "ThreatsWordCount"></p>
 
   <h3 id="protection"><b>The Potential of AI-Driven Protection</b></h3>
   <p id = "Protection_InText">
@@ -106,7 +103,6 @@
     detection system that operates locally on resource-constrained devices, without depending on cloud connectivity (Mostafavi et al. 2026). This suggests AI systems can work directly on IoT devices, making it more 
     practical in certain environments. 
   </p>
-  <p id = "ProtectionWordCount"></p>
 
   <h3 id="limitations"><b>Limitations of AI in IoT Security</b></h3>
   <p id = "Limitations_InText">
@@ -151,7 +147,6 @@
   </tr>
 </table>
 
-<p id = "LimitationsWordCount"></p>
   <h3 id="conclusion"><b>Conclusion: The Future of IoT Security</b></h3>
   <p id = "Conclusion_InText">
     Overall, AI can strengthen IoT security by detecting suspicious activity. Research on anomaly detection and lightweight AI shows promising results, especially for devices with limited computing power 
@@ -159,7 +154,6 @@
     AI should also work alongside strong authentication, encryption and regular software updates (Intizar et al., 2026; Kareem et al., 2025). Ultimately, AI can improve IoT security, but it cannot prevent every 
     cyberattack alone and is not a complete solution. 
   </p>
-  <p id = "ConclusionWordCount"></p>
 
 <h3 id="references"><b>References</b></h3>
 <ol id="References_InText">
@@ -226,7 +220,6 @@
         (Accessed: 24 October 2026).
     </li>
 </ol>
-<p id = "ReferencesWordCount"></p>
 
 <video src = "ENG0018 Presentation.mp4" width = "800" height = "450" controls>
 </video>
@@ -288,30 +281,27 @@
 <hr>
 <script>
   // Function to calculate and display word count for a specified section
-  function displayWordCount(sectionId, outputId) {
+  function displayWordCount(sectionId) {
     // Get the text content from the specified section
     const text = document.getElementById(sectionId).textContent;
     // Split text into words based on spaces and filter out any empty strings
     const wordArray = text.trim().split(/\s+/).filter(word => word.length > 0);
     // Count the words
-    const wordCount = wordArray.length;
-    // Display the individual word count
-    document.getElementById(outputId).innerText = `Word count: ${wordCount}`;
-    
+    const wordCount = wordArray.length;   
     // Return the word count for summing purposes
     return wordCount;
   }
   // Function to calculate and display total word count from selected sections
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
-    const AbstractCount = displayWordCount("AbstractText", "AbstractWordCount");
-    const IntroductionCount = displayWordCount("Introduction_InText", "IntroductionWordCount");
-    const VulnerabilitiesCount = displayWordCount("Vulnerabilities_InText", "VulnerabilitiesWordCount");
-    const ThreatsCount = displayWordCount("Threats_InText", "ThreatsWordCount");
-    const ProtectionCount = displayWordCount("Protection_InText", "ProtectionWordCount");
-    const LimitationsCount = displayWordCount("Limitations_InText", "LimitationsWordCount");
-    const ConclusionCount = displayWordCount("Conclusion_InText", "ConclusionWordCount");
-    const ReferenceCount = displayWordCount("References_InText", "ReferencesWordCount");
+    const AbstractCount = displayWordCount("Abstract_InText");
+    const IntroductionCount = displayWordCount("Introduction_InText");
+    const VulnerabilitiesCount = displayWordCount("Vulnerabilities_InText");
+    const ThreatsCount = displayWordCount("Threats_InText");
+    const ProtectionCount = displayWordCount("Protection_InText");
+    const LimitationsCount = displayWordCount("Limitations_InText");
+    const ConclusionCount = displayWordCount("Conclusion_InText");
+    const ReferenceCount = displayWordCount("References_InText");
     // Calculate the sum of all selected sections
     const totalWordCount = AbstractCount + IntroductionCount + VulnerabilitiesCount + ThreatsCount + ProtectionCount + LimitationsCount + ConclusionCount + ReferenceCount;
     // Display the total word count
