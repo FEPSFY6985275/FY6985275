@@ -113,7 +113,7 @@
   </p>
   <p>Table 1 summarises the AI techniques discussed in this article, highlighting their applications and limitations in IoT cybersecurity.</p>
 
-  <table>
+  <table id="LimitationsTable">
   <caption><b>Comparison of AI Techniques in IoT security </b></caption>
 
   <tr>
@@ -299,7 +299,7 @@
     const VulnerabilitiesCount = displayWordCount("Vulnerabilities_InText");
     const ThreatsCount = displayWordCount("Threats_InText");
     const ProtectionCount = displayWordCount("Protection_InText");
-    const LimitationsCount = displayWordCount("Limitations_InText");
+   const LimitationsCount = displayWordCount("Limitations_InText") + displayWordCount("LimitationsTable");
     const ConclusionCount = displayWordCount("Conclusion_InText");
     const ReferenceCount = displayWordCount("References_InText");
     // Calculate the sum of all selected sections
